@@ -8,6 +8,7 @@ authors = ["Rudi <your@email.com>"]
 python = "^3.11"
 python-telegram-bot = "^20.0"
 ccxt = "^4.0.0"
+feedparser = "^6.0.0"
 pandas = "^2.0.0"
 pandas-ta = "^0.3.14"
 torch = "^2.0.0"
