@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "crypto-sentinel"
+version = "0.1.0"
+description = "AI-powered crypto trading assistant for Telegram"
+authors = ["Rudi <your@email.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+python-telegram-bot = "^20.0"
+ccxt = "^4.0.0"
+pandas = "^2.0.0"
+pandas-ta = "^0.3.14"
+torch = "^2.0.0"
+lightning = "^2.0.0"
+requests = "^2.31.0"
+python-dotenv = "^1.0.0"
+APScheduler = "^3.10.0"
+sqlalchemy = "^2.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
